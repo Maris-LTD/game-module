@@ -6,12 +6,21 @@
     using VContainer;
     using UnityEngine;
 
+    public enum EventScope
+    {
+        Project,    // RootLifetimeScope - Global
+        Scene,      // Scene scope
+        GameObject  // GameObject scope với hierarchy inheritance
+    }
+
     public interface IEventBus    
     {
         void Subscribe<T>(Action<T> message);
         void Unsubscribe<T>(Action<T> handler);
         void Publish<T>(T eventData);
         void ClearAll();
+        
+        EventScope Scope { get; }
     }
     
     public interface IGlobalEventBus : IEventBus
@@ -22,7 +31,6 @@
     {
     }
 
-    // Struct-based key to avoid tuple allocation
     internal readonly struct SubscriptionKey : IEquatable<SubscriptionKey>
     {
         private readonly Type _type;
@@ -50,7 +58,6 @@
         }
     }
 
-    // Pool for reusing handler wrappers
     internal static class HandlerPool<T>
     {
         private static readonly Stack<CachedMessageHandler<T>> _pool = new Stack<CachedMessageHandler<T>>();
@@ -78,16 +85,14 @@
 
         public static void Return(Action<T> handler)
         {
-            if (_activeHandlers.TryGetValue(handler, out var wrapper))
+            if (_activeHandlers.Remove(handler, out var wrapper))
             {
-                _activeHandlers.Remove(handler);
                 wrapper.Reset(null);
                 _pool.Push(wrapper);
             }
         }
     }
 
-    // Reusable message handler to avoid allocations
     internal class CachedMessageHandler<T> : IMessageHandler<T>
     {
         private Action<T> _handler;
@@ -107,19 +112,59 @@
             _handler?.Invoke(message);
         }
     }
+
+    internal static class SignalRegistry
+    {
+        private static readonly Dictionary<Type, EventScope> _signalScopes = new();
+        private static readonly Dictionary<Type, GameObject> _gameObjectScopes = new();
+
+        public static void RegisterSignal<T>(EventScope scope, GameObject gameObject = null)
+        {
+            var type = typeof(T);
+            _signalScopes[type] = scope;
+            
+            if (scope == EventScope.GameObject && gameObject != null)
+            {
+                _gameObjectScopes[type] = gameObject;
+            }
+        }
+
+        public static EventScope GetSignalScope<T>()
+        {
+            var type = typeof(T);
+            return _signalScopes.GetValueOrDefault(type, EventScope.Project);
+        }
+
+        public static GameObject GetGameObjectScope<T>()
+        {
+            var type = typeof(T);
+            return _gameObjectScopes.GetValueOrDefault(type);
+        }
+
+        public static void Clear()
+        {
+            _signalScopes.Clear();
+            _gameObjectScopes.Clear();
+        }
+    }
         
-    public class EventBus : IEventBus, IGlobalEventBus, IInstanceEventBus
+    public class EventBus : IGlobalEventBus, IInstanceEventBus
     {
         private readonly IObjectResolver _container;
         private readonly Dictionary<SubscriptionKey, IDisposable> _subscriptions = new();
-        private readonly Dictionary<Type, object> _subscriberCache = new(); // Cache subscribers
-        private readonly Dictionary<Type, object> _publisherCache = new(); // Cache publishers
+        private readonly Dictionary<Type, object> _subscriberCache = new();
+        private readonly Dictionary<Type, object> _publisherCache = new();
+        
+        public EventScope Scope { get; }
+        private readonly GameObject _gameObject;
 
         [Inject]
-        public EventBus(IObjectResolver container)
+        public EventBus(IObjectResolver container, EventScope scope = EventScope.Project, GameObject gameObject = null)
         {
             _container = container ?? throw new ArgumentNullException(nameof(container));
-            Debug.Log("[EventBus] Initialized successfully with optimizations");
+            Scope = scope;
+            _gameObject = gameObject;
+            Debug.Log($"[EventBus] Initialized successfully with scope: {scope}");
         }
         
         public void Publish<T>(T eventData)
@@ -132,7 +177,14 @@
                     return;
                 }
 
-                // Use cached publisher to avoid repeated resolves
+                var signalScope = SignalRegistry.GetSignalScope<T>();
+                
+                if (!CanPublishToScope<T>(signalScope))
+                {
+                    Debug.LogWarning($"[EventBus] Cannot publish {typeof(T).Name} from {Scope} to {signalScope}");
+                    return;
+                }
+
                 if (!_publisherCache.TryGetValue(typeof(T), out var cachedPublisher))
                 {
                     cachedPublisher = _container.Resolve<IPublisher<T>>();
@@ -157,6 +209,48 @@
                 Debug.LogError($"[EventBus] Stack trace: {ex.StackTrace}");
             }
         }
+
+        private bool CanPublishToScope<T>(EventScope targetScope)
+        {
+            switch (Scope)
+            {
+                case EventScope.Project:
+                    return true;
+                case EventScope.Scene:
+                    return targetScope is EventScope.Scene or EventScope.GameObject;
+                case EventScope.GameObject:
+                    return targetScope == EventScope.GameObject && IsInHierarchy<T>(targetScope);
+                default:
+                    return false;
+            }
+        }
+
+        private bool IsInHierarchy<T>(EventScope targetScope)
+        {
+            if (targetScope != EventScope.GameObject || _gameObject == null)
+                return false;
+
+            var targetGameObject = SignalRegistry.GetGameObjectScope<T>();
+            if (targetGameObject == null)
+                return false;
+
+            return IsChildOf(_gameObject, targetGameObject);
+        }
+
+        private bool IsChildOf(GameObject parent, GameObject child)
+        {
+            if (parent == null || child == null)
+                return false;
+
+            var current = child.transform;
+            while (current != null)
+            {
+                if (current.gameObject == parent)
+                    return true;
+                current = current.parent;
+            }
+            return false;
+        }
         
         public void Subscribe<T>(Action<T> message)
         {
@@ -174,7 +268,6 @@
                     return;
                 }
 
-                // Use struct-based key to avoid tuple allocation
                 var key = new SubscriptionKey(typeof(T), message);
 
                 if (_subscriptions.ContainsKey(key))
@@ -183,7 +276,6 @@
                     return;
                 }
                 
-                // Use cached subscriber to avoid repeated resolves
                 if (!_subscriberCache.TryGetValue(typeof(T), out var cachedSubscriber))
                 {
                     cachedSubscriber = _container.Resolve<ISubscriber<T>>();
@@ -200,7 +292,6 @@
                     return;
                 }
                 
-                // Use pooled handler wrapper to reduce allocations
                 var handlerWrapper = HandlerPool<T>.Rent(message);
                 var disposable = subscriber.Subscribe(handlerWrapper);
                 
@@ -231,7 +322,6 @@
                     return;
                 }
 
-                // Use struct-based key to avoid tuple allocation
                 var key = new SubscriptionKey(typeof(T), handler);
 
                 if (_subscriptions.TryGetValue(key, out var disposable))
@@ -239,7 +329,6 @@
                     disposable?.Dispose();
                     _subscriptions.Remove(key);
                     
-                    // Return handler wrapper to pool
                     HandlerPool<T>.Return(handler);
                 }
                 else
