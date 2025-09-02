@@ -70,7 +70,7 @@ namespace GameModules.DataManagerAPI.Core
             catch (Exception ex)
             {
                 Debug.LogError($"[APIRouter] Error routing request: {ex.Message}");
-                return APIResponse.Error($"Routing error: {ex.Message}", 500);
+                return APIResponse.Error($"Routing error: {ex.Message}");
             }
         }
         

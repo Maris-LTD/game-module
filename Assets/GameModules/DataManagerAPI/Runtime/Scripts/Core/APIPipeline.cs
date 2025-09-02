@@ -61,7 +61,7 @@ namespace GameModules.DataManagerAPI.Core
             catch (Exception ex)
             {
                 Debug.LogError($"[APIPipeline] Error processing request: {ex.Message}");
-                return APIResponse.Error($"Internal server error: {ex.Message}", 500);
+                return APIResponse.Error($"Internal server error: {ex.Message}");
             }
         }
         

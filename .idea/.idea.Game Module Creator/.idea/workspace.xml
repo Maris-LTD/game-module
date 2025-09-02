@@ -5,22 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="64b742ad-9d13-46c1-b0eb-3d1cba15c5c3" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/Assets/0 Games.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/0 Games/Scripts.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/0 Games/Scripts/PubSubEvent.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/GameModules/PubSubEvent.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/0 Games/Scripts/PubSubEvent/EventBus.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/GameModules/PubSubEvent/EventBus.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/0 Games/Scripts/PubSubEvent/EventBus.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/GameModules/PubSubEvent/EventBus.cs.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/0 Games/Scripts/PubSubEvent/EventSystemInstallers.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/GameModules/PubSubEvent/EventSystemInstallers.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/0 Games/Scripts/PubSubEvent/EventSystemInstallers.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/GameModules/PubSubEvent/EventSystemInstallers.cs.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/0 Games/Scripts/PubSubEvent/EventSystemUsageExample.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/GameModules/PubSubEvent/EventSystemUsageExample.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/0 Games/Scripts/PubSubEvent/EventSystemUsageExample.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/GameModules/PubSubEvent/EventSystemUsageExample.cs.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/0 Games/Scripts/PubSubEvent/GameEvent.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/GameModules/PubSubEvent/GameEvent.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/0 Games/Scripts/PubSubEvent/GameEvent.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/GameModules/PubSubEvent/GameEvent.cs.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/0 Games/Scripts/PubSubEvent/README_ScopeSystem.md" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/GameModules/PubSubEvent/README_ScopeSystem.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/0 Games/Scripts/PubSubEvent/README_ScopeSystem.md.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/GameModules/PubSubEvent/README_ScopeSystem.md.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/GameModules/EventSystem.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/GameModules/EventSystem/README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/GameModules/EventSystem/README.md.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.Game Module Creator/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Game Module Creator/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/GameModules/DataManagerAPI/Runtime/Scripts/Controllers/DataManagerAPIController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/GameModules/DataManagerAPI/Runtime/Scripts/Controllers/DataManagerAPIController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/GameModules/DataManagerAPI/Runtime/Scripts/Core/APIPipeline.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/GameModules/DataManagerAPI/Runtime/Scripts/Core/APIPipeline.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/GameModules/DataManagerAPI/Runtime/Scripts/Core/APIRouter.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/GameModules/DataManagerAPI/Runtime/Scripts/Core/APIRouter.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/GameModules/DataManagerAPI/Runtime/Scripts/DTOs/DataManagerDTOs.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/GameModules/DataManagerAPI/Runtime/Scripts/DTOs/DataManagerDTOs.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/GameModules/DataManagerAPI/Runtime/Scripts/Examples/DataManagerAPIExample.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/GameModules/DataManagerAPI/Runtime/Scripts/Examples/DataManagerAPIExample.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

@@ -195,24 +195,24 @@ namespace GameModules.DataManagerAPI.Examples
         /// <summary>
         /// Example of using DTOs for type-safe API calls
         /// </summary>
-        public async Task<ProviderListResponseDTO> GetProvidersWithDTO()
+        public async Task<ProviderListResponseDto> GetProvidersWithDTO()
         {
             var response = await _apiGateway.GetAsync("datamanager", "providers");
             
             if (response.IsSuccess)
             {
-                var providers = JsonConvert.DeserializeObject<ProviderInfoDTO[]>(response.Data);
-                return new ProviderListResponseDTO
+                var providers = JsonConvert.DeserializeObject<ProviderInfoDto[]>(response.Data);
+                return new ProviderListResponseDto
                 {
-                    Providers = new System.Collections.Generic.List<ProviderInfoDTO>(providers),
+                    Providers = new System.Collections.Generic.List<ProviderInfoDto>(providers),
                     TotalCount = providers.Length,
                     Message = "Providers retrieved successfully"
                 };
             }
             
-            return new ProviderListResponseDTO
+            return new ProviderListResponseDto
             {
-                Providers = new System.Collections.Generic.List<ProviderInfoDTO>(),
+                Providers = new System.Collections.Generic.List<ProviderInfoDto>(),
                 TotalCount = 0,
                 Message = response.Message
             };

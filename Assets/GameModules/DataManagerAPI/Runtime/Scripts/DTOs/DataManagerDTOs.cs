@@ -5,7 +5,7 @@ namespace GameModules.DataManagerAPI.DTOs
     /// <summary>
     /// DTO for provider information
     /// </summary>
-    public class ProviderInfoDTO
+    public class ProviderInfoDto
     {
         public string Name { get; set; }
         public bool HasData { get; set; }
@@ -15,9 +15,9 @@ namespace GameModules.DataManagerAPI.DTOs
     /// <summary>
     /// DTO for provider list response
     /// </summary>
-    public class ProviderListResponseDTO
+    public class ProviderListResponseDto
     {
-        public List<ProviderInfoDTO> Providers { get; set; }
+        public List<ProviderInfoDto> Providers { get; set; }
         public int TotalCount { get; set; }
         public string Message { get; set; }
     }
@@ -25,7 +25,7 @@ namespace GameModules.DataManagerAPI.DTOs
     /// <summary>
     /// DTO for data operation request
     /// </summary>
-    public class DataOperationRequestDTO
+    public class DataOperationRequestDto
     {
         public string ProviderName { get; set; }
         public string Data { get; set; }
@@ -35,7 +35,7 @@ namespace GameModules.DataManagerAPI.DTOs
     /// <summary>
     /// DTO for data operation response
     /// </summary>
-    public class DataOperationResponseDTO
+    public class DataOperationResponseDto
     {
         public bool Success { get; set; }
         public string Message { get; set; }
@@ -46,7 +46,7 @@ namespace GameModules.DataManagerAPI.DTOs
     /// <summary>
     /// DTO for bulk data operations
     /// </summary>
-    public class BulkDataOperationDTO
+    public class BulkDataOperationDto
     {
         public List<string> ProviderNames { get; set; }
         public string Operation { get; set; } // "load", "save", "clear"
@@ -56,12 +56,12 @@ namespace GameModules.DataManagerAPI.DTOs
     /// <summary>
     /// DTO for bulk operation response
     /// </summary>
-    public class BulkOperationResponseDTO
+    public class BulkOperationResponseDto
     {
         public int TotalOperations { get; set; }
         public int SuccessfulOperations { get; set; }
         public int FailedOperations { get; set; }
-        public List<DataOperationResponseDTO> Results { get; set; }
+        public List<DataOperationResponseDto> Results { get; set; }
         public string Message { get; set; }
     }
 }
