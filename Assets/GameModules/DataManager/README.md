@@ -194,11 +194,6 @@ public class PlayerStatsProvider
     public void ClearData() { _stats = null; }
 }
 ```
-
-## Hỗ trợ
-
-Nếu gặp vấn đề hoặc có câu hỏi, vui lòng tạo issue trên GitHub repository.
-
 ## License
 
 MIT License - Xem file LICENSE để biết thêm chi tiết.

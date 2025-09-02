@@ -6,7 +6,8 @@
   <component name="ChangeListManager">
     <list default="true" id="64b742ad-9d13-46c1-b0eb-3d1cba15c5c3" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Game Module Creator/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Game Module Creator/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/0 Games/Scripts/PubSubEvent/EventBus.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/0 Games/Scripts/PubSubEvent/EventBus.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/GameModules/DataManager/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/GameModules/DataManager/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Packages/packages-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/packages-lock.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -21,13 +22,13 @@
     <setting file="file://$PROJECT_DIR$/Assets/0 Games/Scripts/PubSubEvent/EventSystemInstallers.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.ide.rider@7921be93db40/Rider/Editor/RiderScriptEditor.cs" root0="SKIP_HIGHLIGHTING" />
   </component>
-  <component name="KubernetesApiPersistence"><![CDATA[{}]]></component>
-  <component name="KubernetesApiProvider"><![CDATA[{
-  "isMigrated": true
-}]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 8
-}]]></component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
   <component name="ProjectId" id="320XmzbH7aVoBiSkwTaUWMcetk7" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -36,6 +37,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "master",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
