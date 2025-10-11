@@ -27,14 +27,6 @@ namespace HoleBox.Systems.Events
 
         private void RegisterProjectSignals()
         {
-            RegisterSignal<StartGameEvent>(EventScope.Project);
-            RegisterSignal<ReturnHomeEvent>(EventScope.Project);
-            RegisterSignal<AddBoosterNumberEvent>(EventScope.Project);
-            RegisterSignal<UseBoosterEvent>(EventScope.Project);
-            RegisterSignal<AddExtraSlotEvent>(EventScope.Project);
-            RegisterSignal<UseRainbowHoleEvent>(EventScope.Project);
-            RegisterSignal<UseUfoBoosterEvent>(EventScope.Project);
-            RegisterSignal<CompleteBoosterEvent>(EventScope.Project);
         }
     }
 
@@ -50,8 +42,6 @@ namespace HoleBox.Systems.Events
 
         private void RegisterSceneSignals()
         {
-            RegisterSignal<CameraSizeSetCompletedEvent>(EventScope.Scene);
-            RegisterSignal<SelectStickManEvent>(EventScope.Scene);
         }
     }
 

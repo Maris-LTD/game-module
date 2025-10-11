@@ -15,13 +15,13 @@ namespace GameModules.DataManager.Examples
         [SerializeField] private float testInterval = 2f;
         
         private float _lastTestTime;
-        private int _testStep = 0;
+        private int _testStep;
         
         private void Start()
         {
             if (dataManager == null)
             {
-                dataManager = FindObjectOfType<DataManager>();
+                dataManager = FindAnyObjectByType<DataManager>();
                 if (dataManager == null)
                 {
                     Debug.LogError("[DataManagerDemo] Không tìm thấy DataManager trong scene!");
