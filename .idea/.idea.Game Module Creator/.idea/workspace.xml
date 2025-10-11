@@ -5,24 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="64b742ad-9d13-46c1-b0eb-3d1cba15c5c3" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Core/AutoInstallAttribute.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Core/AutoInstallAttribute.cs.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Core/AutoInstaller.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Core/AutoInstaller.cs.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Core/ModuleRegistry.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Core/ModuleRegistry.cs.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Core/ModuleScanner.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Core/ModuleScanner.cs.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Core/ModuleScope.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Core/ModuleScope.cs.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Core/VContainerExtensions.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Core/VContainerExtensions.cs.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Specific.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Specific/ProjectLifeTimeScope.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Specific/ProjectLifeTimeScope.cs.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Specific/SceneLifetimeScope.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Specific/SceneLifetimeScope.cs.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.Game Module Creator/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Game Module Creator/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Specific/ProjectLifeTimeScope.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Specific/ProjectLifeTimeScope.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -34,8 +17,7 @@
   </component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/5a41d6b7189842eca409fd0b1c3e3dcf17bf78/04/ef87783a/Type.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/0 Games/Scripts/PubSubEvent/EventSystemInstallers.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.ide.rider@7921be93db40/Rider/Editor/RiderScriptEditor.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/jp.hadashikick.vcontainer@8c70d0b94b30/Runtime/Unity/LifetimeScope.cs" root0="SKIP_HIGHLIGHTING" />
   </component>
   <component name="KubernetesApiPersistence">{}</component>
   <component name="KubernetesApiProvider">{
@@ -124,7 +106,7 @@
       <option name="presentableId" value="Default" />
       <updated>1756558627693</updated>
       <workItem from="1756558628313" duration="6983000" />
-      <workItem from="1760152786550" duration="9414000" />
+      <workItem from="1760152786550" duration="10052000" />
     </task>
     <servers />
   </component>
