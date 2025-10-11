@@ -5,14 +5,24 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="64b742ad-9d13-46c1-b0eb-3d1cba15c5c3" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Core/AutoInstallAttribute.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Core/AutoInstallAttribute.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Core/AutoInstaller.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Core/AutoInstaller.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Core/ModuleRegistry.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Core/ModuleRegistry.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Core/ModuleScanner.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Core/ModuleScanner.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Core/ModuleScope.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Core/ModuleScope.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Core/VContainerExtensions.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Core/VContainerExtensions.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Specific.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Specific/ProjectLifeTimeScope.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Specific/ProjectLifeTimeScope.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Specific/SceneLifetimeScope.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/GameModules/ModuleManager/Specific/SceneLifetimeScope.cs.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Game Module Creator/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Game Module Creator/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/GameModules/DataManager/Samples/BasicUsage/DataManagerDemo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/GameModules/DataManager/Samples/BasicUsage/DataManagerDemo.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/GameModules/PubSubEvent/EventSystemInstallers.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/GameModules/PubSubEvent/EventSystemInstallers.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/GameModules/PubSubEvent/EventSystemUsageExample.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/GameModules/PubSubEvent/EventSystemUsageExample.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/GameModules/PubSubEvent/GameEvent.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/GameModules/PubSubEvent/GameEvent.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -35,24 +45,32 @@
   &quot;associatedIndex&quot;: 8
 }</component>
   <component name="ProjectId" id="320XmzbH7aVoBiSkwTaUWMcetk7" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.sourceCode.C#&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.keymap",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File": [
+      "C#"
+    ]
   }
-}</component>
+}]]></component>
   <component name="RunManager" selected="Attach to Unity Editor.Attach to Unity Editor">
     <configuration name="Start Unity" type="RunUnityExe" factoryName="Unity Executable">
       <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.2.7f2\Editor\Unity.exe" />
@@ -106,7 +124,7 @@
       <option name="presentableId" value="Default" />
       <updated>1756558627693</updated>
       <workItem from="1756558628313" duration="6983000" />
-      <workItem from="1760152786550" duration="2946000" />
+      <workItem from="1760152786550" duration="9414000" />
     </task>
     <servers />
   </component>
@@ -122,5 +140,9 @@
   <component name="UnityUnitTestConfiguration" currentTestLauncher="Both" />
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
   </component>
 </project>
