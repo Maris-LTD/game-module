@@ -1,12 +1,18 @@
 
-namespace HoleBox.Systems.Events
+using GameModules.Core;
+using GameModules.Systems.Events.Demo;
+using MessagePipe;
+
+namespace GameModules.Systems.Events
 {
     using VContainer;
     using VContainer.Unity;
     using UnityEngine;
 
-    public abstract class EventSystemInstaller : IInstaller
+    public abstract class EventSystemInstaller : IInstaller, IGameModuleInstaller
     {
+        public string ModuleName => "EventSystem";
+        
         public abstract void Install(IContainerBuilder builder);
         
         protected void RegisterSignal<T>(EventScope scope, GameObject gameObject = null)
@@ -15,10 +21,12 @@ namespace HoleBox.Systems.Events
         }
     }
 
+    [AutoInstall]
     public class ProjectEventInstaller : EventSystemInstaller
     {
         public override void Install(IContainerBuilder builder)
         {
+            builder.RegisterMessagePipe();
             builder.Register(container => new EventBus(container), Lifetime.Singleton)
                 .As<IEventBus, IGlobalEventBus>();
 
@@ -27,6 +35,7 @@ namespace HoleBox.Systems.Events
 
         private void RegisterProjectSignals()
         {
+            RegisterSignal<TestClickSignal>(EventScope.Project);
         }
     }
 
@@ -34,8 +43,9 @@ namespace HoleBox.Systems.Events
     {
         public override void Install(IContainerBuilder builder)
         {
+            builder.RegisterMessagePipe();
             builder.Register(container => new EventBus(container, EventScope.Scene), Lifetime.Scoped)
-                .As<IEventBus, IInstanceEventBus>();
+                .As<IEventBus, ISceneEventBus>();
 
             RegisterSceneSignals();
         }
@@ -56,6 +66,7 @@ namespace HoleBox.Systems.Events
 
         public override void Install(IContainerBuilder builder)
         {
+            builder.RegisterMessagePipe();
             builder.Register(container => new EventBus(container, EventScope.GameObject, _gameObject), Lifetime.Transient)
                 .As<IEventBus, IInstanceEventBus>();
 

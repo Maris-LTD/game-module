@@ -1,16 +1,20 @@
+using GameModules.Systems.Events;
+using GameModules.Systems.Events.Demo;
 using UnityEngine;
+using VContainer;
 
 public class DebugTestSignal : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    [Inject]
+    private IGlobalEventBus _globalEventBus;
+    
+    private void Start()
     {
-        
+        _globalEventBus.Subscribe<TestClickSignal>(OnTestClickSignal);
     }
-
-    // Update is called once per frame
-    void Update()
+    
+    private void OnTestClickSignal(TestClickSignal signal)
     {
-        
+        Debug.Log("Received TestClickSignal!");
     }
 }

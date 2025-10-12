@@ -1,4 +1,4 @@
-﻿namespace HoleBox.Systems.Events
+﻿namespace GameModules.Systems.Events
 {
     using System;
     using System.Collections.Generic;
@@ -24,6 +24,10 @@
     }
     
     public interface IGlobalEventBus : IEventBus
+    {
+    }
+    
+    public interface ISceneEventBus : IEventBus
     {
     }
 
@@ -148,7 +152,7 @@
         }
     }
         
-    public class EventBus : IGlobalEventBus, IInstanceEventBus
+    public class EventBus : IGlobalEventBus, ISceneEventBus, IInstanceEventBus
     {
         private readonly IObjectResolver _container;
         private readonly Dictionary<SubscriptionKey, IDisposable> _subscriptions = new();
