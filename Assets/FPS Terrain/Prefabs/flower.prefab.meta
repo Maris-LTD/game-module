@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d147d842adbe097498ec4c027d73eb26
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 269524
+  packageName: FPS Terrain
+  packageVersion: 1.0
+  assetPath: Assets/FPS Terrain/Prefabs/flower.prefab
+  uploadId: 624877

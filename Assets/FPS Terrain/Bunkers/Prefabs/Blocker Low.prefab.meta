@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a2aad591ec4652a44af0dc32adbe1869
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 269524
+  packageName: FPS Terrain
+  packageVersion: 1.0
+  assetPath: Assets/FPS Terrain/Bunkers/Prefabs/Blocker Low.prefab
+  uploadId: 624877

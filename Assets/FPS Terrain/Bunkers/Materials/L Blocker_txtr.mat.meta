@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8c478ead89360d2438dce6d193091b29
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 269524
+  packageName: FPS Terrain
+  packageVersion: 1.0
+  assetPath: Assets/FPS Terrain/Bunkers/Materials/L Blocker_txtr.mat
+  uploadId: 624877

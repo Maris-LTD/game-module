@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 17cc53dc20c2d964eaa9da86971b9c78
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 8574412962073106934
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 269524
+  packageName: FPS Terrain
+  packageVersion: 1.0
+  assetPath: Assets/FPS Terrain/Terrain/NewLayer.terrainlayer
+  uploadId: 624877

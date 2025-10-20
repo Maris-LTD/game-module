@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 72e293b6c5bb8e045a6d005ead616c4c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 269524
+  packageName: FPS Terrain
+  packageVersion: 1.0
+  assetPath: Assets/FPS Terrain/Materials/tree_leaf_mt.mat
+  uploadId: 624877

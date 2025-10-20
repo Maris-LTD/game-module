@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: bc32ec57d2721a3479fc32a226ff5d5f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 269524
+  packageName: FPS Terrain
+  packageVersion: 1.0
+  assetPath: Assets/FPS Terrain/Bunkers/Prefabs/Simple_Bunker Low.prefab
+  uploadId: 624877

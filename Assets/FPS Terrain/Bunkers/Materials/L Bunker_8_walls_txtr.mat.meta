@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6ebfb5e3a53bca94b82b0388b0724f4f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 269524
+  packageName: FPS Terrain
+  packageVersion: 1.0
+  assetPath: Assets/FPS Terrain/Bunkers/Materials/L Bunker_8_walls_txtr.mat
+  uploadId: 624877

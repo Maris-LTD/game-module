@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e24214db4579f3a46bb600132104cdb0
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 269524
+  packageName: FPS Terrain
+  packageVersion: 1.0
+  assetPath: Assets/FPS Terrain/Bunkers/Materials/L Simple_Bunker_txtr.mat
+  uploadId: 624877
